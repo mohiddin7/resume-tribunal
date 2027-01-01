@@ -612,7 +612,7 @@ def build_home(items):
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "SoftwareApplication", "name": "Resume Tribunal", "applicationCategory": "BusinessApplication",
          "operatingSystem": "Any", "url": SITE, "sameAs": REPO, "license": "https://opensource.org/licenses/MIT",
-         "softwareVersion": "1.0.0", "image": f"{SITE}assets/og.png", "publisher": {"@type": "Organization", "name": "Resume Tribunal", "email": "tribunal@warmhop.com", "url": SITE}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+         "softwareVersion": "1.0.1", "image": f"{SITE}assets/og.png", "publisher": {"@type": "Organization", "name": "Resume Tribunal", "email": "tribunal@warmhop.com", "url": SITE}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
          "description": "A free, open-source Agent Skill that tailors a resume or CV to a job using only the candidate's own facts. "
                         "A second AI from a different company checks every draft blind, a script flags numbers and names it cannot find in the "
                         "candidate's own words, and the candidate approves each change."},
