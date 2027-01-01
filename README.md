@@ -36,7 +36,7 @@ npx skills add mohiddin7/resume-tribunal
 
 **Never used a terminal?** [Start here](#new-to-this-start-here): paste one message into any AI chat app.
 
-[Website](https://warmhop.com/r/wLWYpGNJ?ref=readme-top&utm_source=readme&utm_medium=referral&utm_campaign=resume-tribunal) · [How it was made](https://warmhop.com/r/9R3btCCB?ref=readme-top&utm_source=readme&utm_medium=referral&utm_campaign=resume-tribunal) · [Resume skills compared](https://warmhop.com/r/nHiARynB?ref=readme-top&utm_source=readme&utm_medium=referral&utm_campaign=resume-tribunal)
+[Website](https://tribunal.warmhop.com/) · [How it was made](https://tribunal.warmhop.com/blog/how-resume-tribunal-was-made.html) · [Resume skills compared](https://tribunal.warmhop.com/blog/resume-skills-compared.html)
 
 ## How it works
 
@@ -67,7 +67,7 @@ The second AI can be reached in four ways. The skill picks the first one that wo
 | **One platform**, where an app can ask several companies' AIs at once | The drafts and reviews run in one place | A few minutes |
 | **One company only**, if you prefer | New chats of your own assistant review blind | A few minutes, and a weaker check |
 
-**Full council** is the default when two or more other AIs run automatically: three AIs each write a draft, critique each other blind, and the best parts are merged before the check. **Quick review** is the default when you would be copying and pasting: one writer and one checker. Full council makes about eight calls against two, and took 27 to 37 minutes in the [recorded example runs](https://warmhop.com/r/mQSvf2z3?ref=readme-modes&utm_source=readme&utm_medium=referral&utm_campaign=resume-tribunal). It sends and receives about five times as much text, spread across your plans: about 30,000 tokens against 6,000 in the worked example, before each model's own reasoning.
+**Full council** is the default when two or more other AIs run automatically: three AIs each write a draft, critique each other blind, and the best parts are merged before the check. **Quick review** is the default when you would be copying and pasting: one writer and one checker. Full council makes about eight calls against two, and took 27 to 37 minutes in the [recorded example runs](https://tribunal.warmhop.com/examples/). It sends and receives about five times as much text, spread across your plans: about 30,000 tokens against 6,000 in the worked example, before each model's own reasoning.
 
 Why three? Each draft gets read by two AIs that didn't write it, so no single model's habits decide the merge. That's a design choice, not proof of a better resume, and the checks after it don't depend on it. Each AI runs at a strength similar to your main assistant or above where its company offers one; where none does, the skill uses the strongest it has, says so, and defaults to a quick review.
 
@@ -157,7 +157,7 @@ A quick review takes about 2 minutes of your time. If your app can't open links,
 Install the Resume Tribunal skill (npx skills add mohiddin7/resume-tribunal), then tailor my resume to this job: [paste the job link]
 ```
 
-**Save it as a skill** so you never paste the link again. Download [resume-tribunal.zip](https://warmhop.com/r/ank5M2Qe?ref=readme-install&utm_source=readme&utm_medium=referral&utm_campaign=resume-tribunal) and upload it once:
+**Save it as a skill** so you never paste the link again. Download [resume-tribunal.zip](https://github.com/mohiddin7/resume-tribunal/releases/latest/download/resume-tribunal.zip) and upload it once:
 
 - Gemini: Settings, Skills, Upload (personal accounts, 18 and over).
 - Claude: Customize, Skills, +, Upload a skill. On Pro or Max, skip the download: Customize, Plugins, Add marketplace, `mohiddin7/resume-tribunal`.
@@ -234,7 +234,7 @@ docs/                        # website and blog; build.py regenerates it
 
 ## Support
 
-Found a problem, or need help? Email [tribunal@warmhop.com](mailto:tribunal@warmhop.com) or [open an issue](https://warmhop.com/r/sdT9x8DB?ref=readme-support&utm_source=readme&utm_medium=referral&utm_campaign=resume-tribunal). Please leave your resume out of the email unless we ask for it.
+Found a problem, or need help? Email [tribunal@warmhop.com](mailto:tribunal@warmhop.com) or [open an issue](https://github.com/mohiddin7/resume-tribunal/issues). Please leave your resume out of the email unless we ask for it.
 
 ## License
 
